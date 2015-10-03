@@ -10,7 +10,9 @@
 1. [ ] Run the following tests:
   1. [ ] `python examples/glut/rift_glut_triangle2.py` Do you see a nice VR triangle in the Rift?
   1. [ ] `python examples/pygame/RiftDemo.py` Do you see a nice VR cube in the Rift?
-  1. [ ] `cd tests` `nosetests` Do all the tests pass?
+  1. [ ] Run unit tests:
+    1. [ ] `cd tests` 
+    1. [ ] `nosetests` Do all the tests pass?
 1. [ ] Commit any new changes
 1. [ ] Set a git tag with the latest version number, e.g. "0.7.0002"
 1. [ ] Push latest changes to github, INCLUDING TAGS

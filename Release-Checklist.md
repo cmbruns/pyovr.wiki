@@ -14,6 +14,7 @@
     1. [ ] `cd tests` 
     1. [ ] `nosetests` Do all the tests pass?
 1. [ ] Commit any new changes
+1. [ ] Remove any temporary `.py` files from folder ovr, such as `translated.py`
 1. [ ] Set a git tag with the latest version number, e.g. "0.7.0002"
 1. [ ] Push latest changes to github, INCLUDING TAGS
 1. [ ] Create a release at github
@@ -26,6 +27,8 @@
 1. [ ] Publish release to PyPi
   1. [ ] `python setup.py sdist`
   1. [ ] `python setup.py register -r pypitest`
-  1. [ ] `python setup.py sdist bdist_msi upload -r pypitest`
+  1. [ ] `python setup.py sdist bdist_wininst upload -r pypitest`
   1. [ ] `python setup.py register -r pypi`
-  1. [ ] `python setup.py sdist bdist_msi upload -r pypi`
+  1. [ ] `python setup.py sdist bdist_wininst upload -r pypi`
+
+Why two different binary windows installers? `bdist_msi` has a better uninstall experience, so I use it for the github distribution. But neither PyPi nor the upload command support `bdist_msi`, so I use `bdist_wininst` for the PyPi distributed version.

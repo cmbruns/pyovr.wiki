@@ -12,5 +12,11 @@
 1. [ ] Commit any new changes
 1. [ ] Set a git tag with the latest version number, e.g. "0.7.0002"
 1. [ ] Push latest changes to github, INCLUDING TAGS
-1. [ ] Create windows installer
-  [ ] python setup.py 
+1. [ ] Create a draft release at github, using that new tag
+1. [ ] Create Windows installer
+  1. [ ] `python setup.py bdist_msi`
+  1. [ ] drag resulting dist/... installer onto github release page
+1. [ ] Publish release to PyPi
+  1. [ ] `python setup.py sdist`
+  1. [ ] `python setup.py register -r pypitest`
+  1. [ ] `python setup.py sdist bdist_msi upload -r pypitest`

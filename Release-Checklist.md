@@ -17,8 +17,10 @@
 1. [ ] Create a draft release at github, using that new tag
 1. [ ] Create Windows installer
   1. [ ] `python setup.py bdist_msi`
-  1. [ ] drag resulting dist/... installer onto github release page
+  1. [ ] Drag resulting dist/... installer onto github release page
 1. [ ] Publish release to PyPi
   1. [ ] `python setup.py sdist`
   1. [ ] `python setup.py register -r pypitest`
   1. [ ] `python setup.py sdist bdist_msi upload -r pypitest`
+  1. [ ] `python setup.py register -r pypi`
+  1. [ ] `python setup.py sdist bdist_msi upload -r pypi`

@@ -1,3 +1,6 @@
+The primary C API documentation is available at https://developer.oculus.com/documentation/pcsdk/latest/concepts/book-dg/
+You should study those documents to learn to use the OVR Rift API. To implement those methods in python, use the following information to translate the code examples:
+
 ## Identifier prefixes become module namespace specifiers
 
 Many function names, constants, and type names in the C OVR API begin with prefixes such as "ovr", "OVR_", or "ovr_". These prefixes are removed in the Python API because all of these identifiers are in the python "ovr" module namespace.

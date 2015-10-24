@@ -1,9 +1,9 @@
 ## Identifier prefixes vs. module namespace
 
-Many function name, constants, and type names in the C++ OVR API begin with prefixes such as "ovr", "OVR_", or "ovr_". These prefixes are removed in the Python API, because all of these identifiers are in the python "ovr" module namespace.
+Many function name, constants, and type names in the C OVR API begin with prefixes such as "ovr", "OVR_", or "ovr_". These prefixes are removed in the Python API, because all of these identifiers are in the python "ovr" module namespace.
 
-For example, the C++ code
-```c++
+For example, the C code
+```c
 ovrHmdDesc desc = ovr_GetHmdDesc(session);
 ```
 
@@ -22,11 +22,11 @@ In the Python API, identifiers are changed like so:
 
 ## Return values vs. exceptions
 
-Many OVR functions in the C++ API return a value of type `ovrResult`. The corresponding functions in the Python API do not return an ovrResult, but rather raise an exception, in the case where ovrResult was not `OVR_SUCCESS`.
+Many OVR functions in the C API return a value of type `ovrResult`. The corresponding functions in the Python API do not return an ovrResult, but rather raise an exception, in the case where ovrResult was not `OVR_SUCCESS`.
 
-For example, the C++ code
+For example, the C code
 
-```c++
+```c
 ovrResult result = ovr_Initialize(nullptr);
 if (OVR_FAILURE(result))
     return;

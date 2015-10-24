@@ -1,6 +1,6 @@
 ## Identifier prefixes vs. module namespace
 
-Many function names, constants, and type names in the C OVR API begin with prefixes such as "ovr", "OVR_", or "ovr_". These prefixes are removed in the Python API, because all of these identifiers are in the python "ovr" module namespace.
+Many function names, constants, and type names in the C OVR API begin with prefixes such as "ovr", "OVR_", or "ovr_". These prefixes are removed in the Python API because all of these identifiers are in the python "ovr" module namespace.
 
 For example, the C code
 ```c

@@ -13,7 +13,7 @@ ovr.KEY_IPD
 ```
 
 In the Python API, identifiers are changed like so:
- 1. All OVR API identifiers are the "ovr" module namespace
+ 1. All OVR API identifiers are in the "ovr" module namespace
  1. Prefix "ovr", "OVR_", or "ovr_" is stripped off; `OVR_KEY_IPD` becomes `ovr.KEY_IPD`
  3. function names begin with a lower case letter `ovr_Shutdown()` becomes `ovr.shutdown()`
  2. Type names, macros, and enum values retain their capitalization `ovrTrackingState` becomes `ovr.TrackingState`, `OVR_KEY_IPD` becomes `ovr.KEY_IPD`, `ovrTrackingCap_Orientation` becomes `ovr.TrackingCap_Orientation`

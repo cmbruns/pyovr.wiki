@@ -41,3 +41,14 @@ except:
 
 ## Output arguments become return values
 
+```
+ovrSession session;
+ovrGraphicsLuid luid;
+result = ovr_Create(&session, &luid);
+```
+
+becomes
+
+```
+session, luid = ovr.create()
+```

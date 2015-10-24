@@ -41,13 +41,15 @@ except:
 
 ## Output arguments become return values
 
+This C code:
+
 ```
 ovrSession session;
 ovrGraphicsLuid luid;
 result = ovr_Create(&session, &luid);
 ```
 
-becomes
+becomes in Python:
 
 ```
 session, luid = ovr.create()

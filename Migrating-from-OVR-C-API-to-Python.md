@@ -4,12 +4,12 @@ Many function names, constants, and type names in the C OVR API begin with prefi
 
 For example, the C code
 ```c
-ovrHmdDesc desc = ovr_GetHmdDesc(session);
+OVR_KEY_IPD
 ```
 
 would become in python
 ```python
-desc = ovr.getHmdDesc(session)
+ovr.KEY_IPD
 ```
 
 In the Python API, identifiers are changed like so:

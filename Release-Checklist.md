@@ -8,7 +8,7 @@
 1. [ ] Resolve any conflicts
 1. [ ] Make sure your PYTHONPATH points to the latest version of pyovr
 1. [ ] Run the following tests:
-  1. [ ] `python examples/glut/rift_glut_triangle2.py` Do you see a nice VR triangle in the Rift?
+  1. [ ] `python examples/glut/rift_demo_glut.py` Do you see a nice VR triangle in the Rift?
   1. [ ] `python examples/pygame/RiftDemo.py` Do you see a nice VR cube in the Rift?
   1. [ ] Run unit tests:
     1. [ ] `cd tests` 

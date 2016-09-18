@@ -44,6 +44,7 @@
   1. [ ] `python setup.py sdist`
   1. [ ] `python setup.py register -r pypitest`
   1. [ ] `python setup.py sdist bdist_wininst upload -r pypitest`
+    1. [ ] Check on https://testpypi.python.org/pypi
   1. [ ] `python setup.py register -r pypi`
   1. [ ] `python setup.py sdist bdist_wininst upload -r pypi`
 

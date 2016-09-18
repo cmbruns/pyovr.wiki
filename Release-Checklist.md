@@ -20,7 +20,7 @@
 1. [ ] Run the following tests:
   1. [ ] `python examples/glut/rift_demo_glut.py` Do you see a nice VR triangle in the Rift?
   1. [ ] `python examples/pygame/RiftDemo.py` Do you see a nice VR cube in the Rift?
-  1. [ ] Run unit tests: runtests.py
+  1. [ ] Run unit tests: tests/runtests.py
 1. [ ] Commit any new changes
 1. [ ] Remove any temporary `.py` files from folder ovr, such as `translated.py`
 1. [ ] Set a git tag with the latest version number, e.g. "0.7.0002"

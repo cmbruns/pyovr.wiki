@@ -23,7 +23,12 @@
   1. [ ] Run unit tests: tests/runtests.py
 1. [ ] Commit any new changes locally
 1. [ ] Remove any temporary `.py` files from folder ovr, such as `translated.py`
+1. [ ] Switch branch back to master
+  1. [ ] TortoiseGit -> Switch/Checkout -> switch to Branch master
+  1. [ ] TortoiseGit -> Merge -> From Branch, eg. "ovr1.8", that you were just working on
 1. [ ] Set a git tag with the latest version number, e.g. "0.7.0002"
+  1. [ ] TortoiseGit -> Show log
+  1. [ ] Far-click top log message (should have tags master & that branch you were working on) -> Create Tag -> Tag eg. "0.7.0002"
 1. [ ] Push latest changes to github, INCLUDING TAGS
 1. [ ] Create a release at github
   1. [ ] Create a draft release at github, using that new tag

@@ -4,11 +4,13 @@
 1. [ ] Synchronize local pyovr repository.
   1. [ ] Go to local git working folder (E:\ckbruns\Documents\git\pyovr)
   1. [ ] Far-click inside folder -> Git Commit
-  1. [ ] Far-click inside folder -> TortoiseGit -> Pull (origin/master)    
+  1. [ ] Far-click inside folder -> TortoiseGit -> Pull (origin/master)
+1. [ ] Create a new git branch
+  1. [ ] Far-click inside pyovr folder -> TortoiseGit -> Switch/Checkout -> Check "Create New Branch" -> change branch to something like "ovr1.8" (1.8 is the SDK version)   
 1. [ ] Increment version number in ovr/version.py
   * First two numbers are the Oculus Rift SDK product and major versions, e.g. "0.7"
   * The third number has 4 digits, and consists of two digits for the OVR minor/patch version, and two digits for the pyovr release version. e.g. "0.7.0002" for the second release of pyovr for libOVR version 0.7.0.0
-1. [ ] Commit changes locally
+1. [ ] Commit changes locally (Git Commit)
 1. [ ] Pull latest version of branch from github
 1. [ ] Resolve any conflicts
 1. [ ] Make sure your PYTHONPATH points to the latest version of pyovr

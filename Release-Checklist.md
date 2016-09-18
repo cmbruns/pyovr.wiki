@@ -38,7 +38,7 @@
   1. [ ] Create Windows installer (on your local computer)
     1. [ ] cygwin -> browse to pyovr folder
     1. [ ] `python setup.py bdist_msi`
-    1. [ ] Drag resulting dist/... installer onto github release page
+    1. [ ] Drag resulting dist/ovr-blah.win32.msi installer onto github release page
   1. [ ] Publish that github release
 1. [ ] Publish release to PyPi
   1. [ ] `python setup.py sdist`

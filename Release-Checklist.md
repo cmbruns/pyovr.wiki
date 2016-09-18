@@ -1,6 +1,7 @@
 ###Follow these steps to create and distribute a new release of pyovr.
 
 1. [ ] Download latest Oculus SDK (https://developer3.oculus.com/downloads/) to folder (eg. E:\Program Files (x86))
+1. [ ] Start Oculus client (if it fails, then check that Oculus VR Runtime Service is running in the services tab of your program manager)
 1. [ ] Synchronize local pyovr repository.
   1. [ ] Go to local git working folder (E:\ckbruns\Documents\git\pyovr)
   1. [ ] Far-click inside folder -> Git Commit

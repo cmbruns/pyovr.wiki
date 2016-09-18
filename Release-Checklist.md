@@ -11,6 +11,7 @@
 1. [ ] Increment version number in ovr/version.py
   * First two numbers are the Oculus Rift SDK product and major versions, e.g. "0.7"
   * The third number has 4 digits, and consists of two digits for the OVR minor/patch version, and two digits for the pyovr release version. e.g. "0.7.0002" for the second release of pyovr for libOVR version 0.7.0.0
+  1. [ ] Also update version number and SDK location at top of translate_header.pl
 1. [ ] Commit changes locally (Git Commit)
 1. [ ] Pull latest version of branch from github
 1. [ ] Resolve any conflicts

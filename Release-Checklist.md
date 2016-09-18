@@ -36,6 +36,7 @@
   1. [ ] Create a draft release at github, using that new tag
   1. [ ] Write release notes in the space provided
   1. [ ] Create Windows installer (on your local computer)
+    1. [ ] cygwin -> browse to pyovr folder
     1. [ ] `python setup.py bdist_msi`
     1. [ ] Drag resulting dist/... installer onto github release page
   1. [ ] Publish that github release

@@ -2,6 +2,9 @@
 
 1. [ ] Download latest Oculus SDK (https://developer3.oculus.com/downloads/) to folder (eg. E:\Program Files (x86))
 1. [ ] Synchronize local pyovr repository.
+  1. [ ] Go to local git working folder (E:\ckbruns\Documents\git\pyovr)
+  1. [ ] Far-click inside folder -> Git Commit
+  1. [ ] Far-click inside folder -> TortoiseGit -> Pull (origin/master)    
 1. [ ] Increment version number in ovr/version.py
   * First two numbers are the Oculus Rift SDK product and major versions, e.g. "0.7"
   * The third number has 4 digits, and consists of two digits for the OVR minor/patch version, and two digits for the pyovr release version. e.g. "0.7.0002" for the second release of pyovr for libOVR version 0.7.0.0

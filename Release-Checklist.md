@@ -30,6 +30,8 @@
   1. [ ] TortoiseGit -> Show log
   1. [ ] Far-click top log message (should have tags master & that branch you were working on) -> Create Tag -> Tag eg. "0.7.0002"
 1. [ ] Push latest changes to github, INCLUDING TAGS
+  1. [ ] TortoiseGit -> Push (master/master)
+  1. [ ] Check box for Include Tags
 1. [ ] Create a release at github
   1. [ ] Create a draft release at github, using that new tag
   1. [ ] Write release notes in the space provided

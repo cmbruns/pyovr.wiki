@@ -20,7 +20,7 @@
 1. [ ] Run the following tests:
   1. [ ] `python examples/glut/rift_demo_glut.py` Do you see a nice VR triangle in the Rift?
   1. [ ] `python examples/pygame/RiftDemo.py` Do you see a nice VR cube in the Rift?
-  1. [ ] Run unit tests:
+  1. [ ] Run unit tests (or runtests.py):
     1. [ ] `cd tests` 
     1. [ ] `nosetests` Do all the tests pass?
 1. [ ] Commit any new changes

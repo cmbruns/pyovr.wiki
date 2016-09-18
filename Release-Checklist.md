@@ -14,6 +14,7 @@
 1. [ ] Commit changes locally (Git Commit)
 1. [ ] Pull latest version of branch from github
 1. [ ] Resolve any conflicts
+1. [ ] If the Oculus SDK has changed, rerun translate_header.pl, create a new \_ovr\<Whatever>.py, and update \__init__.py
 1. [ ] Make sure your PYTHONPATH points to the latest version of pyovr
 1. [ ] Run the following tests:
   1. [ ] `python examples/glut/rift_demo_glut.py` Do you see a nice VR triangle in the Rift?

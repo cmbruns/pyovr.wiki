@@ -2,7 +2,7 @@
 
 1. [ ] Download latest Oculus SDK (https://developer3.oculus.com/downloads/) to folder (eg. E:\Program Files (x86))
 1. [ ] Start Oculus client (if it fails, then check that Oculus VR Runtime Service is running in the services tab of your program manager)
-1. [ ] Make sure your PYTHONPATH points to the latest version of pyovr
+1. [ ] Make sure your PYTHONPATH points to the top folder of your current pyovr git local copy.
 1. [ ] Synchronize local pyovr repository.
   1. [ ] Go to local git working folder (E:\ckbruns\Documents\git\pyovr)
   1. [ ] Far-click inside folder -> Git Commit

@@ -48,5 +48,6 @@
   1. [ ] `python setup.py register -r pypi`
   1. [ ] `python setup.py sdist bdist_wininst upload -r pypi`
     1. [ ] Check on https://pypi.python.org/pypi
+1. [ ] Update README.md on github cmbruns/pyovr
 
 Why two different binary windows installers? `bdist_msi` has a better uninstall experience, so I use it for the github distribution. But neither PyPi nor the upload command support `bdist_msi`, so I use `bdist_wininst` for the PyPi distributed version.

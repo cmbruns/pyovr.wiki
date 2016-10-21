@@ -26,7 +26,7 @@
   1. [ ] `python examples/pygame/RiftDemo.py` Do you see a nice VR cube in the Rift?
   1. [ ] Run unit tests: tests/runtests.py
 1. [ ] Commit any new changes locally
-1. [ ] Remove any temporary `.py` files from folder ovr, such as `translated.py`
+1. [ ] Remove any temporary `.py` files from folder ovr, such as `translated.py` (might not be necessary if you just renamed translated.py)
 1. [ ] Switch branch back to master
   1. [ ] TortoiseGit -> Switch/Checkout -> switch to Branch master
   1. [ ] TortoiseGit -> Merge -> From Branch, eg. "ovr1.8", that you were just working on

@@ -14,6 +14,7 @@
   * First two numbers are the Oculus Rift SDK product and major versions, e.g. "0.7"
   * The third number has 4 digits, and consists of two digits for the OVR minor/patch version, and two digits for the pyovr release version. e.g. "0.7.0002" for the second release of pyovr for libOVR version 0.7.0.0
   1. [ ] Also update version number and SDK location at top of translate_header.pl
+  1. [ ] And update version numbers in README.md
 1. [ ] Commit changes locally (Git Commit)
 1. [ ] Pull latest version from github (origin/master)
 1. [ ] Resolve any conflicts
@@ -53,6 +54,5 @@
   1. [ ] `python setup.py register -r pypi`
   1. [ ] `python setup.py sdist bdist_wininst upload -r pypi`
     1. [ ] Check on https://pypi.python.org/pypi
-1. [ ] Update README.md on github cmbruns/pyovr
 
 Why two different binary windows installers? `bdist_msi` has a better uninstall experience, so I use it for the github distribution. But neither PyPi nor the upload command support `bdist_msi`, so I use `bdist_wininst` for the PyPi distributed version.

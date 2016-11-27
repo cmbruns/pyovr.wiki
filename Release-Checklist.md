@@ -10,6 +10,7 @@
 1. [ ] Create a new git branch
   1. [ ] Far-click inside pyovr folder -> TortoiseGit -> Switch/Checkout -> Check "Create New Branch" -> change branch to something like "ovr1.8" (1.8 is the SDK version)   
 1. [ ] Increment version number in ovr/version.py
+  * Open Eclipse 
   * First two numbers are the Oculus Rift SDK product and major versions, e.g. "0.7"
   * The third number has 4 digits, and consists of two digits for the OVR minor/patch version, and two digits for the pyovr release version. e.g. "0.7.0002" for the second release of pyovr for libOVR version 0.7.0.0
   1. [ ] Also update version number and SDK location at top of translate_header.pl

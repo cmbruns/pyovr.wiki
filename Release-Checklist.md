@@ -14,7 +14,7 @@
   * First two numbers are the Oculus Rift SDK product and major versions, e.g. "0.7"
   * The third number has 4 digits, and consists of two digits for the OVR minor/patch version, and two digits for the pyovr release version. e.g. "0.7.0002" for the second release of pyovr for libOVR version 0.7.0.0
   1. [ ] Also update version number and SDK location at top of translate_header.pl
-  1. [ ] And update version numbers in README.md
+  1. [ ] And update version numbers in README.md (3 locations)
 1. [ ] Commit changes locally (Git Commit)
 1. [ ] Pull latest version from github (origin/master)
 1. [ ] Resolve any conflicts
@@ -42,7 +42,7 @@
   1. [ ] Create a draft release at github, using that new tag
   1. [ ] Write release notes in the space provided
   1. [ ] Create Windows installer (on your local computer)
-    1. [ ] cygwin -> browse to pyovr folder
+    1. [ ] cygwin -> browse to pyovr folder (cd /cygdrive/e/.../git/pyovr)
     1. [ ] `python setup.py bdist_msi`
     1. [ ] Drag resulting dist/ovr-blah.win32.msi installer onto github release page
   1. [ ] Publish that github release

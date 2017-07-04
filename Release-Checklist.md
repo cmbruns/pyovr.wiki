@@ -13,13 +13,13 @@
     * Open Eclipse 
     * First two numbers are the Oculus Rift SDK product and major versions, e.g. "0.7"
     * The third number has 4 digits, and consists of two digits for the OVR minor/patch version, and two digits for the pyovr release version. e.g. "0.7.0002" for the second release of pyovr for libOVR version 0.7.0.0
-    * Also update version number and SDK location at top of translate_header.pl
+    * Also update version number and SDK location at top of ovr/translate_header.pl
     * And update version numbers in README.md (3 locations)
 1. Commit changes locally (Git Commit)
 1. Pull latest version from github (origin/master)
 1. Resolve any conflicts
 1. If the Oculus SDK has changed, open Eclipse
-    * Rerun translate_header.pl 
+    * Rerun ovr/translate_header.pl 
     * Far-click ovr in left window -> Refresh
     * Rename new translated.py file to \_ovr\<Whatever>.py, 
     * Update \__init__.py

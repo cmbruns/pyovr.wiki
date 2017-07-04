@@ -43,16 +43,14 @@
     * Write release notes in the space provided
     * Create Windows installer (on your local computer)
         * cygwin -> browse to pyovr folder (cd /cygdrive/e/.../git/pyovr)
-        * `python setup.py bdist_msi`
+        * `py -2 setup.py bdist_msi`
         * Drag resulting dist/ovr-blah.win32.msi installer onto github release page
     * Publish that github release
 1. Publish release to PyPi
-    * `python setup.py sdist`
-    * `python setup.py register -r pypitest`
-    * `python setup.py sdist bdist_wininst upload -r pypitest`
+    * `py -2 setup.py sdist`
+    * `py -2 setup.py sdist bdist_wininst upload -r pypitest`
         * Check on https://testpypi.python.org/pypi
-    * `python setup.py register -r pypi`
-    * `python setup.py sdist bdist_wininst upload -r pypi`
+    * `py -2 setup.py sdist bdist_wininst upload -r pypi`
         * Check on https://pypi.python.org/pypi
 
 Why two different binary windows installers? `bdist_msi` has a better uninstall experience, so I use it for the github distribution. But neither PyPi nor the upload command support `bdist_msi`, so I use `bdist_wininst` for the PyPi distributed version.
